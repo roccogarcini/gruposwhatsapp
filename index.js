@@ -149,4 +149,3 @@ async function conectar() {
 
 iniciarSupabase()
 conectar()
-
